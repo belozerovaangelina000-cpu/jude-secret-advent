@@ -36,8 +36,8 @@ footer{position:relative;z-index:1;text-align:center;padding:0 18px 35px;color:#
 <footer>MADE WITH CHRISTMAS MAGIC · JUDE BELLINGHAM EDITION · ❄</footer>
 <div class="modal" id="modal"><section class="panel" id="panel"></section></div>
 <script>
-function storageGet(key){try{return storageGet(key)}catch(e){return null}}
-function storageSet(key,value){try{storageSet(key,String(value));return true}catch(e){return false}}
+function storageGet(key){try{return localStorage.getItem(key)}catch(e){return null}}
+function storageSet(key,value){try{localStorage.setItem(key,String(value));return true}catch(e){return false}}
 function readArray(key){try{const value=JSON.parse(storageGet(key)||"[]");return Array.isArray(value)?value:[]}catch(e){return []}}
 const tasks=[
 ["choice","Какой клуб был первым профессиональным клубом Джуда Беллингема?",["Бирмингем Сити","Боруссия Дортмунд","Реал Мадрид"],"Бирмингем Сити","Он дебютировал за первую команду ещё подростком."],
