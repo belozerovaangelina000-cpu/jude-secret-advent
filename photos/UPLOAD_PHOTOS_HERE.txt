@@ -1,0 +1,1 @@
+Upload the 33 JPG files here, preserving names jude_photo_01.jpg through jude_photo_33.jpg. The game expects these exact paths.
